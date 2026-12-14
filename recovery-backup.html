@@ -4,20 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Recovery Phrase and Encrypted Backup - Hide My Text</title>
-  <meta name="description" content="Learn the difference between the Hide My Text 12-word recovery phrase and encrypted backup, what each restores, and how to prepare before changing iPhone.">
+  <meta name="description" content="Use Backup Center in Hide My Text 1.9.2 to check a saved backup, transfer it by AirDrop and verify your contacts on a new iPhone.">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <meta name="theme-color" content="#08110d">
   <meta name="apple-itunes-app" content="app-id=6783043802">
   <link rel="canonical" href="https://asafs88-solutions.github.io/hide-my-text-site/recovery-backup.html">
   <link rel="icon" type="image/png" href="assets/app-icon.png">
   <meta property="og:type" content="article"><meta property="og:locale" content="en_US"><meta property="og:site_name" content="Hide My Text">
-  <meta property="og:title" content="Recovery Phrase and Encrypted Backup"><meta property="og:description" content="Two recovery tools with different jobs. Learn why both matter.">
-  <meta property="og:url" content="https://asafs88-solutions.github.io/hide-my-text-site/recovery-backup.html"><meta property="og:image" content="https://asafs88-solutions.github.io/hide-my-text-site/assets/home-screen.png">
-  <meta property="og:image:alt" content="Hide My Text home screen on iPhone">
-  <meta property="og:image:width" content="1284"><meta property="og:image:height" content="2778">
+  <meta property="og:title" content="Recovery Phrase and Encrypted Backup"><meta property="og:description" content="Use Backup Center in Hide My Text 1.9.2 to check a saved backup, transfer it by AirDrop and verify your contacts on a new iPhone.">
+  <meta property="og:url" content="https://asafs88-solutions.github.io/hide-my-text-site/recovery-backup.html"><meta property="og:image" content="https://asafs88-solutions.github.io/hide-my-text-site/assets/1.9.2/backup.png">
+  <meta property="og:image:alt" content="Backup Center with Export Vault Backup and Backup Health Check">
+  <meta property="og:image:width" content="1206"><meta property="og:image:height" content="2622">
   <meta name="twitter:card" content="summary"><meta name="twitter:title" content="Recovery Phrase and Encrypted Backup">
-  <meta name="twitter:description" content="Learn what each recovery tool restores and why both matter before changing iPhone."><meta name="twitter:image" content="https://asafs88-solutions.github.io/hide-my-text-site/assets/app-icon.png">
-  <link rel="stylesheet" href="styles.css">
+  <meta name="twitter:description" content="Use Backup Center in Hide My Text 1.9.2 to check a saved backup, transfer it by AirDrop and verify your contacts on a new iPhone."><meta name="twitter:image" content="https://asafs88-solutions.github.io/hide-my-text-site/assets/app-icon.png">
+  <link rel="stylesheet" href="styles.css?v=192">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -28,50 +28,41 @@
 
   <main class="page" id="main">
     <header>
-      <p class="eyebrow">Prepare before you need it</p>
-      <h1>Be ready to restore your identity and reconnect.</h1>
-      <p class="lead">The 12-word recovery phrase restores your identity. A current encrypted backup restores supported local records. Keep both ready before changing devices.</p>
-      <div class="actions"><a class="button" href="https://apps.apple.com/app/id6783043802">Get Hide My Text</a><a class="button secondary" href="how-it-works.html">See the Full Workflow</a></div>
+      <p class="eyebrow">Hide My Text · Version 1.9.2</p>
+      <h1>Prepare for a new iPhone.</h1>
+      <p class="lead">Keep the original phone until you have checked the new one. Read waiting messages and files before changing phones or replacing a secure link. An old item may become unreadable. Ask the sender to protect it again using your current link.</p>
     </header>
-    <div class="content">
-      <div class="comparison-grid">
-        <article>
-          <h2>12-word recovery phrase</h2>
-          <p>Recreates the original local identity and private keys. It must remain secret, offline, and in the correct order.</p>
-        </article>
-        <article>
-          <h2>Encrypted backup</h2>
-          <p>Restores supported contact, group, and broadcast-list records. It is encrypted and depends on the correct recovery material.</p>
-        </article>
+    <div class="guide-layout">
+      <div class="content">
+
+      <section id="prepare">
+        <h2>Keep two things separate</h2>
+        <p><strong>Your recovery phrase</strong> restores your identity and private keys. Write all 12 words in order and store them offline. If you have a longer phrase from an older version, keep all the original words.</p><p><strong>Your encrypted backup</strong> contains saved contact, group and broadcast records. It excludes recovery words, messages, trust decisions and active sessions. Store it separately from the words.</p>
+      </section>
+      <section id="check">
+        <h2>Export and check a backup</h2>
+        <ol class="steps">
+        <li>On the original iPhone, open <strong>Backup</strong>. In Backup Center, tap <strong>Export Vault Backup</strong>, then <strong>Save encrypted backup to Files</strong>.</li>
+        <li>Under <strong>Backup Health Check</strong>, choose <strong>Open saved backup</strong> and select the saved copy. You can also paste the encrypted backup text.</li>
+        <li>Turn on <strong>Check my saved recovery phrase too</strong> and enter the words locally. Otherwise the check uses the open vault and cannot confirm that you wrote down the right words.</li>
+        <li>Tap <strong>Check Selected Backup</strong>. This leaves your current vault intact. Resolve any warning before proceeding. Export again after changing contacts or groups.</li>
+      </ol>
+      </section>
+      <section id="move">
+        <h2>Transfer by AirDrop</h2>
+        <p><a href="assets/1.9.2/move.png">View the transfer controls on iPhone</a></p>
+        <ol class="steps">
+        <li>After exporting, tap <strong>Move to a new iPhone</strong>. Choose AirDrop and confirm the receiving device. Send only the encrypted backup.</li>
+        <li>Save it in Files on the new iPhone. Choose <strong>Restore Vault → Open encrypted backup from Files</strong>. Enter the original phrase on that phone and restore.</li>
+        <li>Confirm the records are present before erasing the old phone. Verify pending contacts again and use fresh invitations to <a href="groups-broadcast-lists.html#restore">rejoin groups and lists</a>.</li>
+      </ol>
+      </section>
+
+      <div class="actions"><a class="button" href="support.html">Get support</a><a class="button secondary" href="faq.html">More questions</a></div>
       </div>
-      <section>
-        <h2>What the recovery phrase restores</h2>
-        <p>The phrase recreates the original identity keys. Contact, group, broadcast-list, setting, and local relationship records are carried by the encrypted backup.</p>
-      </section>
-      <section>
-        <h2>What the encrypted backup restores</h2>
-        <p>The encrypted backup works together with the recovery phrase to restore the intended identity and supported local records.</p>
-      </section>
-      <section>
-        <h2>Trust after restore</h2>
-        <p>Restored contacts and group or broadcast-list members return as Pending, ready for fresh verification before exchanging new protected content.</p>
-      </section>
-      <div class="callout"><p><strong>Offline storage is recommended.</strong> Write the recovery phrase down and store it securely offline. In build 71, the standard iOS Copy action on the displayed phrase can place it on the system clipboard.</p></div>
-      <section>
-        <h2>Recovery checklist</h2>
-        <ul>
-          <li>Write the 12 words in order and keep them offline.</li>
-          <li>Keep the phrase out of photos, messages, email, support requests, and the system clipboard.</li>
-          <li>Create a fresh encrypted backup after important contact or destination changes.</li>
-          <li>Store the phrase and backup separately where only the user can access them.</li>
-          <li>Verify restored contacts before exchanging new protected content.</li>
-        </ul>
-      </section>
-      <div class="callout">
-        <h2>Start private. Stay prepared.</h2>
-        <p>Create your vault, protect your recovery phrase, and keep an encrypted backup current.</p>
-        <div class="actions"><a class="button" href="https://apps.apple.com/app/id6783043802">Get Hide My Text</a><a class="button secondary" href="how-it-works.html">See How It Works</a></div>
-      </div>
+      <div class="hero-media"><div class="iphone-frame">
+          <img src="assets/1.9.2/backup.png" width="1206" height="2622" loading="lazy" decoding="async" alt="Backup Center with Export Vault Backup and Backup Health Check">
+        </div></div>
     </div>
   </main>
   <footer><span>&copy; 2026 Hide My Text</span><div class="footer-links"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:wearehidemytext@gmail.com">Contact</a></div></footer>

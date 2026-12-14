@@ -603,3 +603,82 @@ footer {
     scroll-behavior: auto;
   }
 }
+
+/* Product and support pages */
+.hero {
+  padding-block: clamp(2rem, 4vw, 4.5rem);
+  background: radial-gradient(ellipse 37% 55% at 80% 48%, #184f39 0%, transparent 98%);
+}
+.hero h1 {
+  font-size: clamp(2.6rem, 6.65vw, 5.65rem);
+  letter-spacing: -0.05em;
+  text-wrap: balance;
+}
+.tagline {
+  margin: 1.1rem 0;
+  color: var(--accent);
+  font-size: clamp(1.28rem, 2.05vw, 1.62rem);
+  font-weight: 650;
+  line-height: 1.3;
+  text-wrap: balance;
+}
+.hero-note {
+  max-width: 52ch;
+  margin: 1.25rem 0;
+  color: var(--muted);
+}
+.version-note { max-width: 54ch; color: var(--muted); font-size: .92rem; margin-bottom: 0; }
+.jump, .topics a { color: var(--accent); }
+.jump, .text-link, .topics a {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .23em;
+}
+.text-link:hover, .jump:hover, .topics a:hover { text-decoration-thickness: 2px; }
+.actions { align-items: center; gap: 1rem; }
+.iphone-frame { width: min(100%, 292px); padding: 6px; border-radius: 47px; }
+.iphone-frame img { border-radius: 39px; }
+.hero-media { padding: 0.75rem; }
+article h3 { margin-top: 0; font-size: 1.2rem; }
+h2, h3, .page h1 { text-wrap: balance; }
+.band:not(.light) .section-heading p:not(.eyebrow) { color: var(--muted); }
+.page { padding-top: clamp(2.5rem, 5vw, 4rem); }
+.page > header { margin-bottom: 2rem; }
+.guide-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 32%);
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: start;
+}
+.guide-layout .hero-media { align-self: start; }
+.guide-layout .content section:first-child { border-top: 0; padding-top: 0; }
+.steps { line-height: 1.65; color: var(--muted); }
+.topics {
+  justify-content: flex-start;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+  gap: .5rem 1.4rem;
+}
+.topics a { display: inline-flex; align-items: center; min-height: 44px; }
+.topics a:hover, .topics a:focus-visible { color: var(--text); }
+summary { line-height: 1.55; }
+summary::marker { color: var(--accent); }
+details[open] summary { color: var(--accent); }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--cyan); outline-offset: 4px; }
+section[id], h2[id], #contact { scroll-margin-top: 1.75rem; }
+.contact-panel { overflow-wrap: anywhere; }
+.content .link-grid a:not(.button) { color: var(--accent); }
+@media (max-width: 900px) {
+  .hero { background: none; gap: 1.5rem; }
+  .guide-layout { grid-template-columns: minmax(0, 1fr); }
+  .guide-layout .hero-media { justify-self: center; }
+}
+@media (max-width: 680px) {
+  .button { justify-content: center; padding: .6rem .9rem; text-align: center; }
+  .topics { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .page .actions { align-items: stretch; }
+  .hero .actions .button { width: 100%; }
+  .hero h1 { font-size: clamp(2.25rem, 12vw, 4.35rem); }
+  .page { overflow-wrap: anywhere; }
+  .hero-media { padding-inline: .3rem; }
+}
