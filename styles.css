@@ -389,6 +389,23 @@ p {
   gap: clamp(2rem, 6vw, 5rem);
 }
 
+.photo-example, .photo-pair figure { margin: 0; }
+.photo-example img, .photo-pair img, .photo-tile { height: auto; border-radius: 8px; }
+.photo-example figcaption, .photo-pair figcaption {
+  margin-top: .65rem;
+  color: var(--muted);
+  font-size: .94rem;
+  line-height: 1.5;
+}
+.photo-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+  gap: 1.4rem;
+  margin-block: 1.5rem;
+}
+.photo-tile { margin-block: 1.4rem; }
+.page.photo-guide { max-width: 892px; }
+
 .product-shot {
   display: block;
   width: min(100%, 330px);
