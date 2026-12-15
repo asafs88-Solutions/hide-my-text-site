@@ -688,7 +688,25 @@ section[id], h2[id], #contact { scroll-margin-top: 1.75rem; }
 .home-preview .iphone-frame { width: min(100%, 26rem); }
 @media (min-width: 901px) {
   .hero, .guide-layout { grid-template-columns: minmax(0, 1fr) min(40%, 26rem); }
+  .hero {
+    max-width: 65rem;
+    gap: clamp(2rem, 5vw, 4rem);
+    padding-block: clamp(1.25rem, 3.5vh, 3rem);
+  }
+  .hero .home-preview { padding-block: 0; }
+  .hero .iphone-frame { width: min(100%, clamp(18rem, 46vh - 4rem, 22rem)); }
+  .hero .lead { max-width: 46ch; text-wrap: pretty; }
+  .hero-note { font-size: 1.0625rem; }
+  .hero .jump {
+    display: block;
+    width: min(100%, 30rem);
+    padding-top: 1.35rem;
+    margin-top: 1.5rem;
+    border-top: 1px solid var(--line);
+  }
+  .hero .version-note { margin-top: .6rem; font-size: 1rem; }
 }
 @media (max-width: 900px) {
   .home-preview .iphone-frame { width: min(100%, 32rem); }
+  .hero .iphone-frame { width: min(100%, 24rem); }
 }
