@@ -18,6 +18,7 @@
   <meta name="twitter:card" content="summary"><meta name="twitter:title" content="Recovery Phrase and Encrypted Backup">
   <meta name="twitter:description" content="Use Backup Center in Hide My Text 1.9.3 to check a saved backup, transfer it by AirDrop and verify your contacts on a new iPhone."><meta name="twitter:image" content="https://asafs88-solutions.github.io/hide-my-text-site/assets/app-icon.png">
   <link rel="stylesheet" href="styles.css?v=193">
+  <link rel="stylesheet" href="assets/support-guides.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -32,14 +33,10 @@
       <h1>Prepare for a new iPhone.</h1>
       <p class="lead">Keep the original phone until you have checked the new one. Read waiting messages and files before changing phones or replacing a secure link. An old item may become unreadable. Ask the sender to protect it again using your current link.</p>
     </header>
-    <div class="guide-layout">
-      <div class="content">
-
-      <section id="prepare">
+    <div class="guide-layout restore-step"><div class="content"><section id="prepare">
         <h2>Keep two things separate</h2>
         <p><strong>Your recovery phrase</strong> restores your identity and private keys. Write all 12 words in order and store them offline. If you have a longer phrase from an older version, keep all the original words.</p><p><strong>Your encrypted backup</strong> contains saved contact, group and broadcast records. It excludes recovery words, messages, trust decisions and active sessions. Store it separately from the words.</p>
-      </section>
-      <section id="check">
+      </section><section id="check">
         <h2>Export and check a backup</h2>
         <ol class="steps">
         <li>On the original iPhone, open <strong>Backup</strong>. In Backup Center, tap <strong>Export Vault Backup</strong>, then <strong>Save encrypted backup to Files</strong>.</li>
@@ -47,23 +44,17 @@
         <li>Turn on <strong>Check my saved recovery phrase too</strong> and enter the words locally. Otherwise the check uses the open vault and cannot confirm that you wrote down the right words.</li>
         <li>Tap <strong>Check Selected Backup</strong>. This leaves your current vault intact. Resolve any warning before proceeding. Export again after changing contacts or groups.</li>
       </ol>
-      </section>
-      <section id="move">
+      </section><p>If the export is marked partial, oversized archived membership lists are missing. Keep your original records and check what the file contains before relying on it.</p></div><figure class="hero-media"><div class="iphone-frame"><a href="assets/screens/backup.png" aria-label="Open full-size example. Backup Center before export, with Open saved backup under Backup Health Check."><img src="assets/screens/backup.png" alt="Backup Center before export, with Open saved backup under Backup Health Check." loading="lazy" decoding="async" width="1206" height="2622"></a></div><figcaption class="demo-note">Before export. No current backup has been verified on this example phone.</figcaption></figure></div>
+<div class="guide-layout restore-step"><div class="content"><section id="move">
         <h2>Transfer by AirDrop</h2>
-        <p><a href="assets/screens/move.png">View the transfer controls on iPhone</a></p>
+        
         <ol class="steps">
         <li>After exporting, tap <strong>Move to a new iPhone</strong>. Choose AirDrop and confirm the receiving device. Send only the encrypted backup.</li>
         <li>Save it in Files on the new iPhone. Choose <strong>Restore Vault → Open encrypted backup from Files</strong>. Enter the original phrase on that phone and restore.</li>
         <li>Confirm the records are present before erasing the old phone. Verify pending contacts again and use fresh invitations to <a href="groups-broadcast-lists.html#restore">rejoin groups and lists</a>.</li>
       </ol>
-      </section>
-
-      <div class="actions"><a class="button" href="https://apps.apple.com/app/apple-store/id6783043802?pt=129072269&amp;ct=hmt_website&amp;mt=8">Download on the App Store</a><a class="button secondary" href="support.html">Get support</a></div>
-      </div>
-      <div class="hero-media"><div class="iphone-frame">
-          <img src="assets/screens/backup.png" width="1206" height="2622" loading="lazy" decoding="async" alt="Backup Center with Export Vault Backup and Backup Health Check">
-        </div></div>
-    </div>
+      </section><p>On a fresh restore, contacts and memberships are pending and live sessions are absent. Re-pair contacts and compare safety codes. If you merge into an existing vault, new records are pending and saved blocks can revoke matching links. Review the confirmation carefully.</p></div><figure class="hero-media"><div class="iphone-frame"><a href="assets/screens/move.png" aria-label="Open full-size example. Backup Center after export with Save encrypted backup to Files and Move to a new iPhone."><img src="assets/screens/move.png" alt="Backup Center after export with Save encrypted backup to Files and Move to a new iPhone." loading="lazy" decoding="async" width="1206" height="2622"></a></div><figcaption class="demo-note">After export. The save and transfer buttons now appear. The saved copy still needs checking.</figcaption></figure></div>
+<div class="actions"><a class="button" href="https://apps.apple.com/app/apple-store/id6783043802?pt=129072269&amp;ct=hmt_website&amp;mt=8">Download on the App Store</a><a class="button secondary" href="support.html">Get support</a></div>
   </main>
   <footer><span>&copy; 2026 Hide My Text</span><div class="footer-links"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:wearehidemytext@gmail.com">Contact</a></div></footer>
 </body>

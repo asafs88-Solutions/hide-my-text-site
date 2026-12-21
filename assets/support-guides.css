@@ -1,0 +1,18 @@
+
+/* Task guides and sample captures */
+.help-index{margin-block:2rem;display:grid;gap:1.1rem;grid-template-columns:1fr 1fr}
+.help-index section{padding:clamp(1rem,2vw,1.6rem);border:1px solid var(--line);background:var(--surface);border-radius:1.25rem}
+.help-index h2{font-size:1.27rem;letter-spacing:-.02em;margin:0 0 .7rem}
+.help-index a{display:flex;justify-content:space-between;align-items:center;gap:.5rem;line-height:1.4;min-height:46px;color:var(--accent);font-weight:650;text-decoration:none;padding:.55rem 0;border-top:1px solid var(--line)}
+.help-index a:after{content:"→";flex:none}
+.help-index a:hover,.help-index a:focus-visible{text-decoration:underline;text-underline-offset:.25em}
+.soon{padding:.3rem 1.2rem;border-left:3px solid var(--accent);margin:2rem 0 2.75rem;background:var(--surface)}
+.soon p{margin:.75rem 0;line-height:1.6}
+.demo-note{color:var(--muted);font-size:.94rem;line-height:1.5;text-align:center;margin:.9rem auto 0;max-width:32ch;text-wrap:balance}
+.hero-media .demo-note{grid-column:1/-1}
+.guide-layout .hero-media{margin:0}
+.restore-step {border-top:1px solid var(--line);padding:2rem 0;margin-top:2rem}
+.restore-step h2{margin-top:0}
+.restore-intro{max-width:72ch}
+.steps li+li{margin-top:.7rem}
+@media(max-width:740px){.help-index{grid-template-columns:1fr}.help-index a{min-height:48px}.help-index section{padding-bottom:.6rem}}
