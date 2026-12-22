@@ -687,6 +687,14 @@ section[id], h2[id], #contact { scroll-margin-top: 1.75rem; }
 .content .link-grid a:not(.button) { color: var(--accent); }
 @media (max-width: 900px) {
   .hero { background: none; gap: 1.5rem; }
+  .hero .jump {
+    display: inline-block;
+    min-height: 48px;
+    margin-block: 4px;
+    padding-block: 12px;
+    line-height: 1.5;
+    vertical-align: middle;
+  }
   .guide-layout { grid-template-columns: minmax(0, 1fr); }
   .guide-layout .hero-media { justify-self: center; }
 }
