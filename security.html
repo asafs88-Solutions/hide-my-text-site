@@ -3,33 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hide My Text Security: Local Keys and Hybrid Pairing</title>
-  <meta name="description" content="Learn about on-device encryption, hybrid pairing, safety codes, Privacy Shield, and the limits of recovery in Hide My Text 1.9.3.">
+  <title>How Hide My Text Protects Messages and Files on iPhone</title>
+  <meta name="description" content="Learn how to verify a contact, use App Lock and Privacy Shield, and understand what your messaging app can still see when you share an encrypted file.">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
-  <meta name="theme-color" content="#08110d">
+  <meta name="theme-color" content="#040807">
   <meta name="apple-itunes-app" content="app-id=6783043802">
   <link rel="canonical" href="https://asafs88-solutions.github.io/hide-my-text-site/security.html">
   <link rel="icon" type="image/png" href="assets/app-icon.png">
   <meta property="og:type" content="article"><meta property="og:locale" content="en_US"><meta property="og:site_name" content="Hide My Text">
-  <meta property="og:title" content="Hide My Text Security Overview"><meta property="og:description" content="Learn about on-device encryption, hybrid pairing, safety codes, Privacy Shield, and the limits of recovery in Hide My Text 1.9.3.">
-  <meta property="og:url" content="https://asafs88-solutions.github.io/hide-my-text-site/security.html"><meta property="og:image" content="https://asafs88-solutions.github.io/hide-my-text-site/assets/screens/shield.png">
-  <meta property="og:image:alt" content="Settings with Privacy Shield enabled">
-  <meta property="og:image:width" content="1206"><meta property="og:image:height" content="2622">
-  <meta name="twitter:card" content="summary"><meta name="twitter:title" content="Hide My Text Security Overview">
-  <meta name="twitter:description" content="Learn about on-device encryption, hybrid pairing, safety codes, Privacy Shield, and the limits of recovery in Hide My Text 1.9.3."><meta name="twitter:image" content="https://asafs88-solutions.github.io/hide-my-text-site/assets/app-icon.png">
-  <link rel="stylesheet" href="styles.css?v=193">
+  <meta property="og:title" content="How Hide My Text Protects Messages and Files on iPhone"><meta property="og:description" content="Learn how to verify a contact, use App Lock and Privacy Shield, and understand what your messaging app can still see when you share an encrypted file.">
+  <meta property="og:url" content="https://asafs88-solutions.github.io/hide-my-text-site/security.html"><meta property="og:image" content="https://asafs88-solutions.github.io/hide-my-text-site/assets/app-icon.png">
+  <meta property="og:image:alt" content="Hide My Text app icon">
+  <meta property="og:image:width" content="1024"><meta property="og:image:height" content="1024">
+  <meta name="twitter:card" content="summary"><meta name="twitter:title" content="How Hide My Text Protects Messages and Files on iPhone">
+  <meta name="twitter:description" content="Learn how to verify a contact, use App Lock and Privacy Shield, and understand what your messaging app can still see when you share an encrypted file."><meta name="twitter:image" content="https://asafs88-solutions.github.io/hide-my-text-site/assets/app-icon.png">
+  <link rel="stylesheet" href="styles.css?v=200">
   <link rel="stylesheet" href="assets/support-guides.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "How Hide My Text Protects Messages and Files on iPhone", "description": "Learn how to verify a contact, use App Lock and Privacy Shield, and understand what your messaging app can still see when you share an encrypted file.", "url": "https://asafs88-solutions.github.io/hide-my-text-site/security.html", "isPartOf": {"@id": "https://asafs88-solutions.github.io/hide-my-text-site/#website"}, "about": {"@id": "https://asafs88-solutions.github.io/hide-my-text-site/#app"}, "inLanguage": "en-US"}</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="brand" href="./" aria-label="Hide My Text home"><img src="assets/app-icon.png" width="1024" height="1024" alt=""><span>Hide My Text</span></a>
-    <nav aria-label="Main navigation"><a href="how-it-works.html">How It Works</a><a href="security.html" aria-current="page">Security</a><a href="faq.html">FAQ</a><a href="support.html">Support</a></nav>
+    <a class="brand" href="./" aria-label="Hide My Text home"><img src="assets/app-icon-128.png" width="128" height="128" alt=""><span>Hide My Text</span></a>
+    <nav aria-label="Main navigation"><a href="video-privacy.html">Video</a><a href="encrypt-files.html">Files</a><a href="./#plans">Plans</a><a href="how-it-works.html">How It Works</a><a href="security.html" aria-current="page">Security</a><a href="faq.html">FAQ</a><a href="support.html">Support</a></nav>
   </header>
 
   <main class="page" id="main">
     <header>
-      <p class="eyebrow">Hide My Text · Version 1.9.3</p>
+      <p class="eyebrow">Hide My Text · Version 2.0</p>
       <h1>How Hide My Text protects your content.</h1>
       <p class="lead">Encryption happens on your iPhone. Pairing and recipient checks help you confirm who will be able to reveal what you send.</p>
     </header>
@@ -37,7 +38,7 @@
       <div class="content">
       <section>
         <h2>Local-first architecture</h2>
-        <p>The app generates and stores its working identity and encryption keys locally on the device. It works without a Hide My Text account, email address, phone number, or Hide My Text messaging server.</p>
+        <p>The sharing app can still see delivery details, such as who shared an item and when. Hide My Text generates and stores its working identity and encryption keys locally on the device. It works without a Hide My Text account, email address, phone number, or Hide My Text messaging server.</p>
       </section>
       <section>
         <h2>Contact pairing</h2>
@@ -55,7 +56,7 @@
         <p>The invite and response establish the cryptographic relationship. Comparing the safety phrase through a separate trusted method confirms the contact identity before you choose <strong>Codes Match on Both Phones</strong> and confirm with <strong>I Compared It Live</strong>.</p>
       </section>
       <section>
-        <h2 id="shield">App Lock and Privacy Shield</h2>
+        <h2 id="shield">App Lock and Privacy Shield</h2><p>Open <strong>Settings</strong> and turn on <strong>App lock</strong> or <strong>Privacy Shield</strong>. Both controls are available on Free and Premium. Neither plan prevents screenshots.</p>
         <p>Hide My Text requires an iPhone device passcode to create and open its encrypted local vault. Face ID or Touch ID is optional and may be used for App Lock when available, with the device passcode as fallback. The additional App Lock prompt is user-configurable, while the iPhone device passcode remains required. With standard App Lock, the background grace period is 90 seconds.</p>
         <p>In <strong>Settings</strong>, turn on <strong>Privacy Shield</strong>. This enables App Lock, locks the vault when the app goes into the background and requires authentication for every reveal. Revealed text clears after 15 seconds. Copying revealed text and third-party keyboards are disabled. Screenshots are still possible.</p>
         <p>Keep the iPhone passcode enabled to preserve access to the device-only vault key. The recovery phrase and latest encrypted backup provide the recovery path when moving to a new device or rebuilding the local vault.</p>
@@ -67,9 +68,7 @@
       </section>
       <div class="actions"><a class="button" href="https://apps.apple.com/app/apple-store/id6783043802?pt=129072269&amp;ct=hmt_website&amp;mt=8">Download on the App Store</a><a class="button secondary" href="support.html">Get support</a></div>
       </div>
-      <div class="hero-media"><div class="iphone-frame">
-          <img src="assets/screens/shield.png" width="1206" height="2622" loading="lazy" decoding="async" alt="Settings with Privacy Shield enabled">
-        </div><p class="demo-note">Settings example with Privacy Shield and App Lock enabled.</p></div>
+      <figure class="hero-media"><div class="iphone-frame"><a href="assets/11.webp" aria-label="Enlarge screen. Privacy Shield and App lock are on in this example. Both work on Free too."><img src="assets/11.webp" width="660" height="1434" alt="Privacy Shield and App lock are on in this example. Both work on Free too." decoding="async" loading="lazy"></a></div><figcaption class="demo-note">Privacy Shield and App lock are on in this example. Both work on Free too.</figcaption></figure>
     </div>
   </main>
   <footer><span>&copy; 2026 Hide My Text</span><div class="footer-links"><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="mailto:wearehidemytext@gmail.com">Contact</a></div></footer>
