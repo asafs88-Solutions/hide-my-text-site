@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url><loc>https://asafs88-solutions.github.io/hide-my-text-site/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://asafs88-solutions.github.io/hide-my-text-site/how-it-works.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://asafs88-solutions.github.io/hide-my-text-site/encrypt-text.html</loc><lastmod>2026-12-28</lastmod></url>
@@ -16,5 +17,16 @@
   <url><loc>https://asafs88-solutions.github.io/hide-my-text-site/redact-text-iphone-photo.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://asafs88-solutions.github.io/hide-my-text-site/hide-sensitive-info-iphone-screenshot.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://asafs88-solutions.github.io/hide-my-text-site/boarding-pass-photo-privacy.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://asafs88-solutions.github.io/hide-my-text-site/video-privacy.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url>
+    <loc>https://asafs88-solutions.github.io/hide-my-text-site/video-privacy.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://asafs88-solutions.github.io/hide-my-text-site/media/sample-edited.jpg</video:thumbnail_loc>
+      <video:title>Blur one face in a video on iPhone</video:title>
+      <video:description>Watch the blur follow the woman on the right as she turns and waves. The other three faces stay visible in this silent Hide My Text 2.0 example.</video:description>
+      <video:content_loc>https://asafs88-solutions.github.io/hide-my-text-site/media/sample-edited.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:publication_date>2026-12-21T09:29:48+02:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>

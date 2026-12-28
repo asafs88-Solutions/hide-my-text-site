@@ -14,7 +14,7 @@ function move(e){
 portrait.addEventListener('pointermove',move,{passive:true});portrait.addEventListener('pointerdown',move,{passive:true});
 portrait.onpointerleave=()=>$('#face').style.transform='';
 const vids=all('video'),[original,edited]=vids,seek=$('#seek'),toggle=$('#toggle');
-let playing=false,frame,session=0,duration=9.84,target=0,ready=false;
+let playing=false,frame,session=0,duration=9.84,target=0;
 function clock(t){return '0:'+String(Math.round(t)).padStart(2,'0')}
 function display(t){seek.value=t;$('#counter').textContent=clock(t)+' / '+clock(duration);seek.setAttribute('aria-valuetext',t.toFixed(1)+' seconds')}
 function state(p){playing=p;toggle.classList.toggle('playing',p);toggle.setAttribute('aria-label',(p?'Pause':'Play')+' both videos')}
@@ -35,7 +35,14 @@ function play(){
  Promise.all(vids.map(v=>{v.muted=true;return v.play()})).then(()=>{if(id===session)tick()}).catch(()=>{if(id===session)failed()});
 }
 for(const v of vids){
- v.addEventListener('loadedmetadata',()=>{if(!ready&&target)v.currentTime=target;if(vids.every(k=>Number.isFinite(k.duration))){ready=true;duration=Math.min(...vids.map(k=>k.duration));seek.max=duration;display(target)}});
+ v.addEventListener('loadedmetadata',()=>{
+  // Both durations can be known before the second metadata event runs.
+  // Apply the pending jump to each player independently.
+  if(target)v.currentTime=target;
+  if(vids.every(k=>Number.isFinite(k.duration))){
+   duration=Math.min(...vids.map(k=>k.duration));seek.max=duration;display(target)
+  }
+ });
  v.addEventListener('ended',()=>{if(playing){pause();display(duration)}});
  v.addEventListener('error',failed)
 }
