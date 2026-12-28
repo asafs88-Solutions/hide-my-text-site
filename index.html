@@ -11,7 +11,7 @@
   <meta name="theme-color" content="#040807">
   <meta name="apple-itunes-app" content="app-id=6783043802">
   <link rel="canonical" href="https://asafs88-solutions.github.io/hide-my-text-site/">
-  <link rel="icon" type="image/png" href="assets/app-icon.png">
+  <link rel="icon" type="image/png" href="assets/app-icon-128.png">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Hide My Text">
@@ -26,8 +26,8 @@
   <meta name="twitter:title" content="Hide My Text for iPhone | Blur Faces in Videos &amp; Encrypt Files">
   <meta name="twitter:description" content="Blur a face in a video, cover details in photos or encrypt a PDF on your iPhone. Watch the demos and compare plans. No Hide My Text account, email or phone required.">
   <meta name="twitter:image" content="https://asafs88-solutions.github.io/hide-my-text-site/assets/app-icon.png">
-  <link rel="stylesheet" href="site.css?v=200">
-  <script defer src="site.js?v=200"></script>
+  <link rel="stylesheet" href="site.css?v=200-video-1">
+  <script defer src="site.js?v=200-video-1"></script>
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -85,7 +85,11 @@
 <button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu"><span></span><span></span></button></div></header>
 <main id="main">
 <section id="home"><div class="wrap hero">
-<div id="portrait" aria-hidden="true"><img id="face" src="assets/identity.webp" fetchpriority="high" alt=""><div></div></div>
+<div id="portrait" aria-hidden="true"><picture style="display:contents">
+<source media="(max-width: 750px)" srcset="assets/identity-512.webp 512w, assets/identity-800.webp 800w" sizes="(max-width: 545px) 112vw, 610px">
+<source media="(max-width: 1100px)" srcset="assets/identity-512.webp 512w, assets/identity-800.webp 800w, assets/identity-1000.webp 1000w" sizes="62vw">
+<img id="face" src="assets/identity.webp" srcset="assets/identity-800.webp 800w, assets/identity-1000.webp 1000w, assets/identity.webp 1254w" sizes="(max-width: 1360px) 61vw, 818px" width="1254" height="1254" fetchpriority="high" alt="">
+</picture><div></div></div>
 <div class="intro"><p class="eyebrow"><i></i> iPhone &nbsp; / &nbsp; Version 2.0</p>
 <h1>Privacy without <br><em>a profile.</em></h1>
 <p class="lead"><span>No account. No email. No phone number.</span> Blur faces in videos and encrypt messages, PDFs and other files on your iPhone.</p>
@@ -96,10 +100,16 @@
 <div class="copy"><p class="eyebrow">Video Privacy</p><h2>Keep the wave.<br><em>Hide one face.</em></h2>
 <p>Follow the friend on the right as she turns and waves. Hide My Text follows the selected face while the other three stay visible.</p>
 <div class="jumps"><button data-time="turn">See the turn</button><button data-time="wave" id="wave">See the wave</button></div>
-<p class="note"><a href="video-privacy.html">See how to blur a face in a video</a>. Free includes one compatible video export up to 15 seconds each calendar month. Check every frame before sharing. A blur can still leave a face recognizable.</p></div>
+<div class="video-screen">
+  <a class="zoom-shot" href="assets/41.webp" aria-label="Enlarge the Video Privacy face selection screen"><img src="assets/41.webp" width="660" height="1434" loading="lazy" alt="Video Privacy shows four numbered faces. Face 2 on the right is selected in cyan."></a>
+  <div><strong>Video Privacy</strong><span>Face 2 is selected. The other three faces stay visible.</span>
+  <a class="zoom-shot" href="assets/41.webp">Enlarge screen <span aria-hidden="true">↗</span></a>
+  <a href="video-privacy.html">Read the video guide</a></div>
+</div>
+<p class="note">Free includes one compatible video export up to 15 seconds each calendar month. Check every frame before sharing. A blur can still leave a face recognizable.</p></div>
 <div class="player">
-<figure><video playsinline muted preload="none" poster="media/sample.jpg" src="media/sample.mp4" aria-label="Original silent clip of four friends waving"></video><figcaption>Original</figcaption></figure>
-<figure><video playsinline muted preload="none" poster="media/sample-edited.jpg" src="media/sample-edited.mp4" aria-label="Edited silent clip with the rightmost face blurred"></video><figcaption>HMT blur</figcaption></figure>
+<figure><video playsinline muted preload="none" poster="media/sample-960.webp" src="media/sample.mp4" aria-label="Original silent clip of four friends waving"></video><figcaption>Original</figcaption></figure>
+<figure><video playsinline muted preload="none" poster="media/sample-edited-960.webp" src="media/sample-edited.mp4" aria-label="Edited silent clip with the rightmost face blurred"></video><figcaption>HMT blur</figcaption></figure>
 <div class="controls"><button id="toggle" aria-label="Play both videos"><span class="play"></span></button><input id="seek" type="range" min="0" max="9.84" value="0" step="0.01" aria-label="Seek both videos"><output aria-live="off" id="counter">0:00 / 0:10</output><button id="replay" aria-label="Replay both videos"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button></div>
 <p id="status" role="status"></p>
 <small>Silent staged footage from <a href="https://mixkit.co/free-stock-video/group-of-friends-smiling-and-waving-indoors-100320/">Mixkit</a>. Actual HMT development export. No endorsement implied. <a href="media/sample.mp4">Original</a> · <a href="media/sample-edited.mp4">Edited MP4</a></small>
@@ -115,8 +125,8 @@
 </div></section>
 <div id="version"></div><div id="new-title"></div><div id="photo-title"></div><div id="sharing-title"></div><section id="features" class="band"><div class="wrap"><p class="eyebrow">Inside version 2.0</p><h2>Explore the <em>app.</em></h2>
 <div class="duo gallery"><div><div class="choices" id="choices" aria-label="Choose a feature"></div>
-<div class="detail" aria-live="polite"><small id="tier">Premium</small><h3 id="featureTitle">Hide the writing. Keep the party.</h3><p id="featureText">Use Cover for a solid box, Blur to soften a detail or Crop to leave it out. Check the edited copy before sharing.</p></div></div>
-<div class="stage featurestage"><button id="photoCompare" aria-controls="featureShot">Show original</button><img class="phone" src="assets/19.webp" id="featureShot" width="660" height="1434" alt="Three lines covered on a whiteboard" loading="lazy"></div></div>
+<div class="detail" aria-live="polite"><small id="tier">Free and Premium</small><h3 id="featureTitle">Review the edited video.</h3><p id="featureText">Play the full copy and check every face, reflection and sound. Save the edited MP4, share it as an ordinary video or protect it for a paired recipient.</p><a id="videoGuide" href="video-privacy.html">How to use Video Privacy</a></div></div>
+<div class="stage featurestage"><button hidden id="photoCompare" aria-controls="featureShot">Show original</button><a id="featureZoom" class="zoom-shot" href="assets/42.webp"><img class="phone" src="assets/42.webp" id="featureShot" width="660" height="1434" alt="Video Privacy edited copy with one face blurred, sound removed and options to play, save, share or protect the video" loading="lazy"><span>Enlarge screen ↗</span></a></div></div>
 <small>Hide My Text 2.0 simulator screens use fictional contacts and staged content.</small></div></section>
 <section id="plans" class="band"><div class="wrap"><p class="eyebrow">Version 2.0 plans · US dollars</p><h2>Start free. <em>Choose your pace.</em></h2>
 <p class="subtitle">Updating won’t start a subscription. Your vault, contacts and groups stay on this iPhone. Free limits apply to new actions. Photo masking, previously free, now requires Premium.</p>
@@ -167,6 +177,11 @@
 <a href="support.html#premium">Manage Premium <span aria-hidden="true">↗</span></a>
 <a href="faq.html">More questions <span aria-hidden="true">↗</span></a></div><div class="actions" id="final-cta-title"><a class="pill primary" href="https://apps.apple.com/app/apple-store/id6783043802?pt=129072269&amp;ct=hmt_website&amp;mt=8">Download on the App Store</a><a class="quiet" href="support.html">Browse support</a></div></div></section>
 </main>
+<dialog id="screenViewer" aria-label="Enlarged app screenshot">
+  <form method="dialog"><button aria-label="Close screenshot" autofocus>Close ×</button></form>
+  <img alt="">
+  <a href="assets/41.webp">Open full resolution ↗</a>
+</dialog>
 <footer><div class="wrap"><strong>Hide My Text</strong><span>© 2026 · Made for iPhone</span>
 <a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple EULA</a></div></footer>
 </body></html>

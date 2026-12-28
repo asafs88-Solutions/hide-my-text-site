@@ -57,9 +57,9 @@ all('[data-file]').forEach(btn=>btn.onclick=()=>{
  if(alt){pic.alt=alt;pic.src='assets/'+id+'.webp'}pic.hidden=!alt;$('#envelope').hidden=!!alt;
 });
 const features=[
+ ['Video Privacy',42,'Free and Premium','Review the edited video.','Play the full copy and check every face, reflection and sound. Save the edited MP4, share it as an ordinary video or protect it for a paired recipient.'],
  ['Photos',19,'Premium','Hide the writing. Keep the party.','Three lines on the whiteboard were covered by hand. Choose Cover for a solid box, Blur to soften a detail or Crop to leave it out. Check the new copy before sharing.'],
  ['Batch',36,'Premium','Check up to five photos.','Find matching text across the pictures you choose. Review every match, adjust each image and export clean PNG copies or protect the batch as one PDF.'],
- ['Video',41,'Free and Premium','Choose who to blur.','Find faces in video and select a face on the timeline. Use Track for moving details or Fixed for one spot. Correct missed frames and review the full export.'],
  ['Messages',13,'Free and Premium','Write to someone you trust.','Check the recipient and protect your message as an encrypted letter. Short messages also have a compact text option. The recipient opens the protected message in Hide My Text.'],
  ['Contacts',4,'Free and Premium','Pair two iPhones.','Exchange an invitation and response by QR or QR image within 15 minutes. Compare the full safety phrase in person or on a trusted call before confirming.'],
  ['Groups',21,'Join on Free · Create with Premium','One update. Private replies.','An admin can send an encrypted update to approved members. Each member can reply privately to the admin. Other members do not receive that reply.'],
@@ -73,13 +73,33 @@ function showPhoto(before){
  originalPhoto=before;
  const picture=$('#featureShot');
  picture.src='assets/'+(before?67:19)+'.webp';
+ $('#featureZoom').href=picture.src;
  picture.alt=before?'Original group photo with writing visible on the whiteboard':'Same group photo with three whiteboard lines covered manually';
  comparePhoto.textContent=before?'Show covered photo':'Show original';
 }
 comparePhoto.onclick=()=>showPhoto(!originalPhoto);
 features.forEach(([name,id,plan,title,body],i)=>{
  const btn=document.createElement('button');btn.textContent=name;$('#choices').append(btn);
- btn.onclick=()=>{select(btn);$('#tier').textContent=plan;$('#featureTitle').textContent=title;$('#featureText').textContent=body;$('#featureShot').alt='Hide My Text '+name+' screen with sample content';comparePhoto.hidden=id!==19;if(id===19)showPhoto(false);else $('#featureShot').src='assets/'+id+'.webp'};
+ btn.onclick=()=>{select(btn);$('#tier').textContent=plan;$('#featureTitle').textContent=title;$('#featureText').textContent=body;$('#videoGuide').hidden=id!==42;
+ const shot=$('#featureShot');
+ shot.alt=id===42?'Video Privacy edited copy with one face blurred, sound removed and options to play, save, share or protect the video':'Hide My Text '+name+' screen with sample content';
+ comparePhoto.hidden=id!==19;
+ if(id===19)showPhoto(false);
+ else {shot.src='assets/'+id+'.webp';$('#featureZoom').href=shot.src}};
 });$('#choices button').click();
 const costs=[['$4.99','per month'],['$24.99','every 6 months'],['$39.99','per year']];
 all('[data-cost]').forEach(b=>b.onclick=()=>{select(b);let [price,term]=costs[b.dataset.cost];$('#amount').textContent=price;$('#period').textContent=term;$('#terms').textContent='One week free if offered and eligible, then '+price+' '+term+'.'});
+
+const viewer=$('#screenViewer');
+if(viewer && typeof viewer.showModal==='function'){
+ all('.zoom-shot').forEach(link=>link.addEventListener('click',e=>{
+  if(e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return;
+  e.preventDefault();
+  const image=viewer.querySelector('img');
+  image.alt=(link.querySelector('img')||$('.video-screen img')).alt;
+  image.src=link.href;
+  viewer.querySelector('a').href=link.href;
+  viewer.showModal();
+ }));
+ viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close()});
+}
