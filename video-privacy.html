@@ -43,7 +43,11 @@
     .watch video:focus-visible { outline: 3px solid var(--cyan); outline-offset: 4px; }
     .watch figcaption { color: var(--muted); font-size: .95rem; line-height: 1.6; margin-top: .75rem; }
     .watch .content { max-width: 69ch; }
-    .watch .actions { margin-top: 1.25rem; }
+    .watch .actions { margin-top: .9rem; gap: .35rem 1.25rem; }
+    @media (max-width: 22rem) {
+      .watch figcaption { margin-top: .4rem; }
+      .watch .actions { margin-top: .5rem; }
+    }
     .watch .actions a { display: inline-flex; align-items: center; min-height: 44px; }
   </style>
   <script type="application/ld+json">
@@ -82,9 +86,12 @@
       <figcaption id="credit">Silent, staged example · <a class="text-link" href="https://mixkit.co/free-stock-video/group-of-friends-smiling-and-waving-indoors-100320/">Footage from Mixkit</a>. No endorsement implied.</figcaption>
     </figure>
     <div class="content">
+      <div class="actions">
+        <a class="button" href="https://apps.apple.com/app/apple-store/id6783043802?pt=129072269&amp;ct=hmt_website&amp;mt=8">Download on the App Store</a>
+        <a class="text-link" href="./#demos">Compare the original and edited videos</a>
+      </div>
       <p id="scene">Watch the blur follow the woman on the right as she turns and waves. The other three faces stay visible in this silent Hide My Text 2.0 example.</p>
       <p>We selected one face and exported this clip with <strong>Blur</strong> in a development build of Hide My Text. Before sharing, watch the whole edited clip, especially when someone moves quickly or turns away. A blurred face can still be recognizable.</p>
-      <p><a class="text-link" href="./#demos">Compare the original and edited videos</a></p>
       <section aria-labelledby="available">
         <h2 id="available">How to blur one face and check the result</h2>
         <ol class="steps"><li>Open <strong>Video Privacy → Choose video</strong>. Choose an unprotected standard dynamic range (SDR) clip with one compatible video track, up to 100 MB.</li>
@@ -99,7 +106,6 @@
         <h2>How many free videos can I export?</h2>
         <p>Free includes one compatible export up to 15 seconds per calendar month. Premium supports longer clips without a monthly quota. The edited MP4 can be up to 1080p and 100 MB. Your original stays unchanged.</p>
         <p>The export counts when the edited copy is ready for review. Saving the same result again uses no extra export. Creating a new edit counts again. <a href="./#plans">Compare Free and Premium</a>.</p>
-        <div class="actions"><a class="button" href="https://apps.apple.com/app/apple-store/id6783043802?pt=129072269&amp;ct=hmt_website&amp;mt=8">Download on the App Store</a></div>
       </section>
     </div>
   </main>

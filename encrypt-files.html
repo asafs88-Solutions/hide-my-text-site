@@ -19,6 +19,17 @@
   <meta name="twitter:description" content="Encrypt a PDF for a trusted contact, send the .hmtfile by email or chat and open it on another iPhone. Check file limits for Free and Premium."><meta name="twitter:image" content="https://asafs88-solutions.github.io/hide-my-text-site/assets/app-icon.png">
   <link rel="stylesheet" href="styles.css?v=200">
   <link rel="stylesheet" href="assets/support-guides.css">
+  <style>
+    .file-actions { margin-top: 1rem; gap: .4rem 1.25rem; }
+    .file-actions span { display: flex; flex-wrap: wrap; column-gap: 1.25rem; }
+    .lead .text-link { white-space: nowrap; }
+    @media (max-width: 22rem) {
+      .page h1 { font-size: 2rem; margin-bottom: .6rem; }
+      .page .lead { margin-bottom: .5rem; }
+      .file-actions { margin-top: .5rem; row-gap: 0; }
+    }
+    .file-actions .text-link { display: inline-flex; align-items: center; min-height: 44px; }
+  </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "How to Encrypt a PDF on iPhone | Hide My Text", "description": "Encrypt a PDF for a trusted contact, send the .hmtfile by email or chat and open it on another iPhone. Check file limits for Free and Premium.", "url": "https://asafs88-solutions.github.io/hide-my-text-site/encrypt-files.html", "isPartOf": {"@id": "https://asafs88-solutions.github.io/hide-my-text-site/#website"}, "about": {"@id": "https://asafs88-solutions.github.io/hide-my-text-site/#app"}, "inLanguage": "en-US"}</script>
 </head>
 <body>
@@ -32,23 +43,35 @@
     <header>
       <p class="eyebrow">Hide My Text · Version 2.0</p>
       <h1>How to encrypt a PDF, photo or video on iPhone</h1>
-      <p class="lead">Both people need Hide My Text. <a class="text-link" href="how-it-works.html#setup">Pair your iPhones</a>, then choose <strong>Hide → File → Document</strong>. Tap <strong>Choose Document</strong>, select your PDF, confirm the recipient and tap <strong>Hide File</strong>. Attach the encrypted <strong>.hmtfile</strong> copy to your email or message. Keep the original PDF out of the chat.</p><p class="plan-note">Free includes one file send up to 5 MB and one open up to 100 MB per day. Premium supports up to 100 MB per file without a daily quota. Each person uses their own allowance. <a href="./#plans">Compare plans</a>.</p>
-      <div class="actions"><a class="button" href="https://apps.apple.com/app/apple-store/id6783043802?pt=129072269&amp;ct=hmt_website&amp;mt=8">Download on the App Store</a><a class="text-link" href="#send">See how to open it</a></div>
+      <p class="lead">Both people need Hide My Text. <a class="text-link" href="how-it-works.html#setup">Pair your iPhones</a> first. Send the encrypted <strong>.hmtfile</strong> attachment and keep the original PDF out of the chat.</p>
+      <div class="actions file-actions">
+        <a class="button" href="https://apps.apple.com/app/apple-store/id6783043802?pt=129072269&amp;ct=hmt_website&amp;mt=8">Download on the App Store</a>
+        <span><a class="text-link" href="#send">Send a file</a><a class="text-link" href="#receive">Open a received file</a></span>
+      </div>
+      <p class="plan-note">Free includes one file send up to 5 MB and one open up to 100 MB per day. Premium supports up to 100 MB per file without a daily quota. Each person uses their own allowance. <a href="./#plans">Compare plans</a>.</p>
     </header>
     <div class="guide-layout restore-step"><div class="content"><section id="formats">
         <h2>Supported files and size limits</h2>
         <p>Protect one supported file at a time. Standalone audio files are unsupported. Encryption adds some overhead, and your email or messaging service may have a lower limit.</p>
         <ul><li><strong>Documents</strong> — TXT, PDF, DOCX</li><li><strong>Photos</strong> — JPG, JPEG, PNG, HEIC, HEIF</li><li><strong>Videos</strong> — MP4, MOV, AVI</li></ul>
+        <p>Encrypting a video leaves its frames and metadata unchanged. <a href="video-privacy.html">See how to blur one face before sharing a video</a>.</p>
       </section><section id="send">
-        <h2>Send and open a file</h2>
+        <h2>Send an encrypted file</h2>
         <ol class="steps">
         <li>Open <strong>Hide → File</strong>. Choose a trusted contact, group or broadcast list.</li>
-        <li>For a PDF, DOCX or TXT file, tap <strong>Document → Choose Document</strong>. For a photo or video, tap <strong>Media</strong>, then <strong>Choose from Photo Album</strong> or <strong>Choose from Files</strong>.</li>
+        <li>For a PDF, DOCX or TXT file, tap <strong>Document → Choose Document</strong> and select your file. For a photo or video, tap <strong>Media</strong>, then <strong>Choose from Photo Album</strong> or <strong>Choose from Files</strong>.</li>
         <li>Check the audience. Tap <strong>Hide File</strong> for a contact or <strong>Hide Group/List File</strong> for a group or broadcast list.</li>
-        <li>Tap <strong>Share Protected File</strong> to use your usual app. Make sure you attach the protected copy.</li>
-        <li>On the receiving iPhone, choose <strong>Reveal → File → Choose Hidden File</strong>. Open the encrypted attachment once. Saving or sharing a revealed file creates a copy outside the vault.</li>
-      </ol>
+        <li>Tap <strong>Share Protected File</strong>. Attach the encrypted <strong>.hmtfile</strong> copy to your email or message.</li>
+        </ol>
       </section></div><figure class="hero-media"><div class="iphone-frame"><a href="assets/16.webp" aria-label="Enlarge screen. Sample PDF ready for Alex. Check the name and file before tapping Hide File."><img src="assets/16.webp" width="660" height="1434" alt="Sample PDF ready for Alex. Check the name and file before tapping Hide File." decoding="async" loading="lazy"></a></div><figcaption class="demo-note">Sample PDF ready for Alex. Check the name and file before tapping Hide File.</figcaption></figure></div>
+<section class="content restore-step" id="receive" aria-labelledby="receive-title">
+        <h2 id="receive-title">Open a received file</h2>
+        <ol class="steps">
+          <li>On the receiving iPhone, open Hide My Text and choose <strong>Reveal → File → Choose Hidden File</strong>.</li>
+          <li>Select the encrypted <strong>.hmtfile</strong> attachment and open it once.</li>
+        </ol>
+        <p>Saving or sharing a revealed file creates a copy outside the vault.</p>
+      </section>
 <div class="guide-layout restore-step"><div class="content"><section id="import">
         <h2>Import from Mail or Files with Premium</h2>
         <p>Open and unlock Hide My Text first, with a trusted contact, group or list ready. Only one import can wait at a time. Longer shared text arrives as a TXT file. In the other app, select one item and choose <strong>Share → Hide My Text</strong>. Open Hide My Text within 10 minutes and tap <strong>Hide → Receive Shared Content</strong>. Choose the recipient and protect the item before sharing it.</p><p>If nothing appears, check that you have a trusted contact, group or broadcast destination. Try sharing again from the original app.</p>
@@ -61,7 +84,7 @@
         <li>Choose <strong>Cover</strong> to hide sensitive details with solid black. <strong>Blur</strong> adjusts to the size of your selection for a stronger effect on close-ups. Faces can still be recognizable and text can remain readable.</li>
         <li>To crop, finish or clear your selection first. Tap <strong>Crop</strong>. Drag the edges or pinch to resize the frame. Drag inside it to move it.</li>
         <li>Check the finished image. With a trusted destination set up, tap <strong>Protect clean copy</strong> to return to the file screen, confirm the recipient and finish encrypting it.</li>
-      </ol><p><a href="remove-photo-location-iphone.html">Clean photo metadata</a> supports individual photos up to 5 MB on Free or 100 MB on Premium. It removes source information such as location, date and camera details from the new PNG. A visible street sign or address still needs covering. The copy may be resized to 4096 pixels per side. Your original stays unchanged. Encrypting a video does not edit the frames or remove its metadata. To blur faces before sending, <a href="video-privacy.html">edit the video in Video Privacy</a>.</p>
+      </ol><p><a href="remove-photo-location-iphone.html">Clean photo metadata</a> supports individual photos up to 5 MB on Free or 100 MB on Premium. It removes source information such as location, date and camera details from the new PNG. A visible street sign or address still needs covering. The copy may be resized to 4096 pixels per side. Your original stays unchanged.</p>
       </section></div><figure class="hero-media"><div class="iphone-frame"><a href="assets/19.webp" aria-label="Enlarge screen. Photo Privacy with three lines covered on a whiteboard. Review the entire photo before protecting the copy."><img src="assets/19.webp" width="660" height="1434" alt="Photo Privacy with three lines covered on a whiteboard. Review the entire photo before protecting the copy." decoding="async" loading="lazy"></a></div><figcaption class="demo-note">Photo Privacy with three lines covered on a whiteboard. Review the entire photo before protecting the copy.</figcaption></figure></div>
 <div class="actions"><a class="button" href="https://apps.apple.com/app/apple-store/id6783043802?pt=129072269&amp;ct=hmt_website&amp;mt=8">Download on the App Store</a><a class="button secondary" href="support.html">Get support</a></div>
   </main>
